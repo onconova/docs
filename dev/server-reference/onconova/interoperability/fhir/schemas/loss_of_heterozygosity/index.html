@@ -66,15 +66,15 @@
     
       <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
     
-      <link rel="stylesheet" href="../../../../../../assets/document_dates/tippy/material.css">
-    
-      <link rel="stylesheet" href="../../../../../../assets/document_dates/tippy/shift-away.css">
-    
       <link rel="stylesheet" href="../../../../../../assets/document_dates/tippy/tippy.css">
     
       <link rel="stylesheet" href="../../../../../../assets/document_dates/tippy/scale.css">
     
+      <link rel="stylesheet" href="../../../../../../assets/document_dates/tippy/shift-away.css">
+    
       <link rel="stylesheet" href="../../../../../../assets/document_dates/tippy/light.css">
+    
+      <link rel="stylesheet" href="../../../../../../assets/document_dates/tippy/material.css">
     
       <link rel="stylesheet" href="../../../../../../assets/document_dates/tippy/backdrop.css">
     
@@ -7759,10 +7759,10 @@
 </span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19"></a>        <span class="n">externalSource</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
 </span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20"></a>        <span class="n">externalSourceId</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
 </span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21"></a>        <span class="n">caseId</span><span class="o">=</span><span class="n">obj</span><span class="o">.</span><span class="n">fhirpath_single</span><span class="p">(</span>
-</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22"></a>            <span class="s2">&quot;Observation.subject.reference.getValue()&quot;</span>
-</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23"></a>        <span class="p">)</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">&quot;Patient/&quot;</span><span class="p">,</span> <span class="s2">&quot;&quot;</span><span class="p">),</span>
-</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24"></a>        <span class="n">date</span><span class="o">=</span><span class="n">obj</span><span class="o">.</span><span class="n">fhirpath_single</span><span class="p">(</span><span class="s2">&quot;Observation.effectiveDateTime.getValue()&quot;</span><span class="p">),</span>
-</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25"></a>        <span class="n">value</span><span class="o">=</span><span class="n">obj</span><span class="o">.</span><span class="n">fhirpath_single</span><span class="p">(</span><span class="s2">&quot;Observation.valueQuantity.value.getValue()&quot;</span><span class="p">),</span>
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22"></a>            <span class="s2">"Observation.subject.reference.getValue()"</span>
+</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23"></a>        <span class="p">)</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">"Patient/"</span><span class="p">,</span> <span class="s2">""</span><span class="p">),</span>
+</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24"></a>        <span class="n">date</span><span class="o">=</span><span class="n">obj</span><span class="o">.</span><span class="n">fhirpath_single</span><span class="p">(</span><span class="s2">"Observation.effectiveDateTime.getValue()"</span><span class="p">),</span>
+</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25"></a>        <span class="n">value</span><span class="o">=</span><span class="n">obj</span><span class="o">.</span><span class="n">fhirpath_single</span><span class="p">(</span><span class="s2">"Observation.valueQuantity.value.getValue()"</span><span class="p">),</span>
 </span><span id="__span-0-26"><a id="__codelineno-0-26" name="__codelineno-0-26"></a>    <span class="p">)</span>
 </span></code></pre></div></td></tr></table></div>
             </details>
@@ -7812,12 +7812,12 @@
 </span><span id="__span-0-32"><a id="__codelineno-0-32" name="__codelineno-0-32"></a>    <span class="n">resource</span> <span class="o">=</span> <span class="n">fhir</span><span class="o">.</span><span class="n">OnconovaLossOfHeterozygosity</span><span class="o">.</span><span class="n">model_construct</span><span class="p">()</span>
 </span><span id="__span-0-33"><a id="__codelineno-0-33" name="__codelineno-0-33"></a>    <span class="n">resource</span><span class="o">.</span><span class="n">id</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">obj</span><span class="o">.</span><span class="n">id</span><span class="p">)</span>
 </span><span id="__span-0-34"><a id="__codelineno-0-34" name="__codelineno-0-34"></a>    <span class="n">resource</span><span class="o">.</span><span class="n">text</span> <span class="o">=</span> <span class="n">Narrative</span><span class="p">(</span>
-</span><span id="__span-0-35"><a id="__codelineno-0-35" name="__codelineno-0-35"></a>        <span class="n">status</span><span class="o">=</span><span class="s2">&quot;generated&quot;</span><span class="p">,</span>
-</span><span id="__span-0-36"><a id="__codelineno-0-36" name="__codelineno-0-36"></a>        <span class="n">div</span><span class="o">=</span><span class="sa">f</span><span class="s1">&#39;&lt;div xmlns=&quot;http://www.w3.org/1999/xhtml&quot;&gt;</span><span class="si">{</span><span class="n">obj</span><span class="o">.</span><span class="n">description</span><span class="si">}</span><span class="s1">&lt;/div&gt;&#39;</span><span class="p">,</span>
+</span><span id="__span-0-35"><a id="__codelineno-0-35" name="__codelineno-0-35"></a>        <span class="n">status</span><span class="o">=</span><span class="s2">"generated"</span><span class="p">,</span>
+</span><span id="__span-0-36"><a id="__codelineno-0-36" name="__codelineno-0-36"></a>        <span class="n">div</span><span class="o">=</span><span class="sa">f</span><span class="s1">'&lt;div xmlns="http://www.w3.org/1999/xhtml"&gt;</span><span class="si">{</span><span class="n">obj</span><span class="o">.</span><span class="n">description</span><span class="si">}</span><span class="s1">&lt;/div&gt;'</span><span class="p">,</span>
 </span><span id="__span-0-37"><a id="__codelineno-0-37" name="__codelineno-0-37"></a>    <span class="p">)</span>
 </span><span id="__span-0-38"><a id="__codelineno-0-38" name="__codelineno-0-38"></a>    <span class="n">resource</span><span class="o">.</span><span class="n">effectiveDateTime</span> <span class="o">=</span> <span class="n">obj</span><span class="o">.</span><span class="n">date</span><span class="o">.</span><span class="n">isoformat</span><span class="p">()</span>
 </span><span id="__span-0-39"><a id="__codelineno-0-39" name="__codelineno-0-39"></a>    <span class="n">resource</span><span class="o">.</span><span class="n">subject</span> <span class="o">=</span> <span class="n">Reference</span><span class="p">(</span>
-</span><span id="__span-0-40"><a id="__codelineno-0-40" name="__codelineno-0-40"></a>        <span class="n">reference</span><span class="o">=</span><span class="sa">f</span><span class="s2">&quot;Patient/</span><span class="si">{</span><span class="n">obj</span><span class="o">.</span><span class="n">caseId</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">,</span>
+</span><span id="__span-0-40"><a id="__codelineno-0-40" name="__codelineno-0-40"></a>        <span class="n">reference</span><span class="o">=</span><span class="sa">f</span><span class="s2">"Patient/</span><span class="si">{</span><span class="n">obj</span><span class="o">.</span><span class="n">caseId</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span>
 </span><span id="__span-0-41"><a id="__codelineno-0-41" name="__codelineno-0-41"></a>    <span class="p">)</span>
 </span><span id="__span-0-42"><a id="__codelineno-0-42" name="__codelineno-0-42"></a>    <span class="n">resource</span><span class="o">.</span><span class="n">valueQuantity</span> <span class="o">=</span> <span class="n">fhir</span><span class="o">.</span><span class="n">OnconovaLossOfHeterozygosityValueQuantity</span><span class="p">(</span>
 </span><span id="__span-0-43"><a id="__codelineno-0-43" name="__codelineno-0-43"></a>        <span class="n">value</span><span class="o">=</span><span class="n">obj</span><span class="o">.</span><span class="n">value</span>
@@ -7844,7 +7844,7 @@
 
     </div>
 
-</div><div class='document-dates-plugin-wrapper document-dates-bottom'><div class='document-dates-plugin'><span data-tippy-content='Created: 2026-04-26'><span class='material-icons' data-icon='doc_created'></span><time datetime='2026-04-26T16:12:36.914507' locale='en'>2026-04-26</time></span><span data-tippy-content='Last Update: 2026-04-26'><span class='material-icons' data-icon='doc_modified'></span><time datetime='2026-04-26T16:12:36.914507' locale='en'>2026-04-26</time></span><span data-tippy-content='Author: runner'><span class='material-icons' data-icon='doc_author'></span>runner</span></div></div>
+</div><div class='document-dates-plugin-wrapper document-dates-bottom'><div class='document-dates-plugin'><span data-tippy-content='Created: 2026-12-02'><span class='material-icons' data-icon='doc_created'></span><time datetime='2026-12-02T16:56:28.631556' locale='en'>2026-12-02</time></span><span data-tippy-content='Last Update: 2026-12-02'><span class='material-icons' data-icon='doc_modified'></span><time datetime='2026-12-02T16:56:28.631556' locale='en'>2026-12-02</time></span><span data-tippy-content='Author: runner'><span class='material-icons' data-icon='doc_author'></span>runner</span></div></div>
 
 
 

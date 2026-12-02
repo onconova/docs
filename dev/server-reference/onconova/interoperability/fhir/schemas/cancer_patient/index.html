@@ -66,15 +66,15 @@
     
       <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
     
-      <link rel="stylesheet" href="../../../../../../assets/document_dates/tippy/material.css">
-    
-      <link rel="stylesheet" href="../../../../../../assets/document_dates/tippy/shift-away.css">
-    
       <link rel="stylesheet" href="../../../../../../assets/document_dates/tippy/tippy.css">
     
       <link rel="stylesheet" href="../../../../../../assets/document_dates/tippy/scale.css">
     
+      <link rel="stylesheet" href="../../../../../../assets/document_dates/tippy/shift-away.css">
+    
       <link rel="stylesheet" href="../../../../../../assets/document_dates/tippy/light.css">
+    
+      <link rel="stylesheet" href="../../../../../../assets/document_dates/tippy/material.css">
     
       <link rel="stylesheet" href="../../../../../../assets/document_dates/tippy/backdrop.css">
     
@@ -7812,32 +7812,32 @@
 </span><span id="__span-0-34"><a id="__codelineno-0-34" name="__codelineno-0-34"></a>        <span class="n">externalSource</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
 </span><span id="__span-0-35"><a id="__codelineno-0-35" name="__codelineno-0-35"></a>        <span class="n">externalSourceId</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
 </span><span id="__span-0-36"><a id="__codelineno-0-36" name="__codelineno-0-36"></a>        <span class="n">clinicalCenter</span><span class="o">=</span><span class="n">obj</span><span class="o">.</span><span class="n">fhirpath_single</span><span class="p">(</span>
-</span><span id="__span-0-37"><a id="__codelineno-0-37" name="__codelineno-0-37"></a>            <span class="s2">&quot;Patient.extension(&#39;http://onconova.github.io/fhir/StructureDefinition/onconova-ext-cancer-patient-clinical-center&#39;).valueString.getValue()&quot;</span>
+</span><span id="__span-0-37"><a id="__codelineno-0-37" name="__codelineno-0-37"></a>            <span class="s2">"Patient.extension('http://onconova.github.io/fhir/StructureDefinition/onconova-ext-cancer-patient-clinical-center').valueString.getValue()"</span>
 </span><span id="__span-0-38"><a id="__codelineno-0-38" name="__codelineno-0-38"></a>        <span class="p">),</span>
 </span><span id="__span-0-39"><a id="__codelineno-0-39" name="__codelineno-0-39"></a>        <span class="n">clinicalIdentifier</span><span class="o">=</span><span class="n">obj</span><span class="o">.</span><span class="n">fhirpath_single</span><span class="p">(</span>
-</span><span id="__span-0-40"><a id="__codelineno-0-40" name="__codelineno-0-40"></a>            <span class="s2">&quot;Patient.identifier.where(type.coding.code=&#39;MR&#39;).value.getValue()&quot;</span>
+</span><span id="__span-0-40"><a id="__codelineno-0-40" name="__codelineno-0-40"></a>            <span class="s2">"Patient.identifier.where(type.coding.code='MR').value.getValue()"</span>
 </span><span id="__span-0-41"><a id="__codelineno-0-41" name="__codelineno-0-41"></a>        <span class="p">),</span>
 </span><span id="__span-0-42"><a id="__codelineno-0-42" name="__codelineno-0-42"></a>        <span class="n">consentStatus</span><span class="o">=</span><span class="bp">cls</span><span class="o">.</span><span class="n">map_to_internal</span><span class="p">(</span>
-</span><span id="__span-0-43"><a id="__codelineno-0-43" name="__codelineno-0-43"></a>            <span class="s2">&quot;consentStatus&quot;</span><span class="p">,</span>
+</span><span id="__span-0-43"><a id="__codelineno-0-43" name="__codelineno-0-43"></a>            <span class="s2">"consentStatus"</span><span class="p">,</span>
 </span><span id="__span-0-44"><a id="__codelineno-0-44" name="__codelineno-0-44"></a>            <span class="n">obj</span><span class="o">.</span><span class="n">fhirpath_single</span><span class="p">(</span>
-</span><span id="__span-0-45"><a id="__codelineno-0-45" name="__codelineno-0-45"></a>                <span class="s2">&quot;Patient.extension(&#39;http://onconova.github.io/fhir/StructureDefinition/onconova-ext-cancer-patient-consent-status&#39;).valueCode.getValue()&quot;</span>
+</span><span id="__span-0-45"><a id="__codelineno-0-45" name="__codelineno-0-45"></a>                <span class="s2">"Patient.extension('http://onconova.github.io/fhir/StructureDefinition/onconova-ext-cancer-patient-consent-status').valueCode.getValue()"</span>
 </span><span id="__span-0-46"><a id="__codelineno-0-46" name="__codelineno-0-46"></a>            <span class="p">),</span>
 </span><span id="__span-0-47"><a id="__codelineno-0-47" name="__codelineno-0-47"></a>        <span class="p">),</span>
 </span><span id="__span-0-48"><a id="__codelineno-0-48" name="__codelineno-0-48"></a>        <span class="n">vitalStatus</span><span class="o">=</span><span class="bp">cls</span><span class="o">.</span><span class="n">map_to_internal</span><span class="p">(</span>
-</span><span id="__span-0-49"><a id="__codelineno-0-49" name="__codelineno-0-49"></a>            <span class="s2">&quot;vitalStatus&quot;</span><span class="p">,</span>
+</span><span id="__span-0-49"><a id="__codelineno-0-49" name="__codelineno-0-49"></a>            <span class="s2">"vitalStatus"</span><span class="p">,</span>
 </span><span id="__span-0-50"><a id="__codelineno-0-50" name="__codelineno-0-50"></a>            <span class="n">obj</span><span class="o">.</span><span class="n">fhirpath_single</span><span class="p">(</span>
-</span><span id="__span-0-51"><a id="__codelineno-0-51" name="__codelineno-0-51"></a>                <span class="s2">&quot;Patient.deceasedDateTime.extension(&#39;http://onconova.github.io/fhir/StructureDefinition/onconova-ext-cancer-patient-vital-status&#39;).valueCodeableConcept.coding&quot;</span>
+</span><span id="__span-0-51"><a id="__codelineno-0-51" name="__codelineno-0-51"></a>                <span class="s2">"Patient.deceasedDateTime.extension('http://onconova.github.io/fhir/StructureDefinition/onconova-ext-cancer-patient-vital-status').valueCodeableConcept.coding"</span>
 </span><span id="__span-0-52"><a id="__codelineno-0-52" name="__codelineno-0-52"></a>            <span class="p">),</span>
 </span><span id="__span-0-53"><a id="__codelineno-0-53" name="__codelineno-0-53"></a>        <span class="p">),</span>
 </span><span id="__span-0-54"><a id="__codelineno-0-54" name="__codelineno-0-54"></a>        <span class="n">gender</span><span class="o">=</span><span class="n">CodedConcept</span><span class="p">(</span>
-</span><span id="__span-0-55"><a id="__codelineno-0-55" name="__codelineno-0-55"></a>            <span class="n">code</span><span class="o">=</span><span class="n">obj</span><span class="o">.</span><span class="n">fhirpath_single</span><span class="p">(</span><span class="s2">&quot;Patient.gender.getValue()&quot;</span><span class="p">),</span>
+</span><span id="__span-0-55"><a id="__codelineno-0-55" name="__codelineno-0-55"></a>            <span class="n">code</span><span class="o">=</span><span class="n">obj</span><span class="o">.</span><span class="n">fhirpath_single</span><span class="p">(</span><span class="s2">"Patient.gender.getValue()"</span><span class="p">),</span>
 </span><span id="__span-0-56"><a id="__codelineno-0-56" name="__codelineno-0-56"></a>            <span class="n">system</span><span class="o">=</span><span class="bp">cls</span><span class="o">.</span><span class="n">_get_gender_codesystem</span><span class="p">(),</span>
 </span><span id="__span-0-57"><a id="__codelineno-0-57" name="__codelineno-0-57"></a>        <span class="p">),</span>
 </span><span id="__span-0-58"><a id="__codelineno-0-58" name="__codelineno-0-58"></a>        <span class="n">race</span><span class="o">=</span><span class="p">(</span>
 </span><span id="__span-0-59"><a id="__codelineno-0-59" name="__codelineno-0-59"></a>            <span class="n">CodedConcept</span><span class="p">(</span><span class="o">**</span><span class="n">coding</span><span class="p">)</span>
 </span><span id="__span-0-60"><a id="__codelineno-0-60" name="__codelineno-0-60"></a>            <span class="k">if</span> <span class="p">(</span>
 </span><span id="__span-0-61"><a id="__codelineno-0-61" name="__codelineno-0-61"></a>                <span class="n">coding</span> <span class="o">:=</span> <span class="n">obj</span><span class="o">.</span><span class="n">fhirpath_single</span><span class="p">(</span>
-</span><span id="__span-0-62"><a id="__codelineno-0-62" name="__codelineno-0-62"></a>                    <span class="s2">&quot;Patient.extension(&#39;http://hl7.org/fhir/us/core/StructureDefinition/us-core-race&#39;).extension(&#39;ombCategory&#39;).valueCoding&quot;</span>
+</span><span id="__span-0-62"><a id="__codelineno-0-62" name="__codelineno-0-62"></a>                    <span class="s2">"Patient.extension('http://hl7.org/fhir/us/core/StructureDefinition/us-core-race').extension('ombCategory').valueCoding"</span>
 </span><span id="__span-0-63"><a id="__codelineno-0-63" name="__codelineno-0-63"></a>                <span class="p">)</span>
 </span><span id="__span-0-64"><a id="__codelineno-0-64" name="__codelineno-0-64"></a>            <span class="p">)</span>
 </span><span id="__span-0-65"><a id="__codelineno-0-65" name="__codelineno-0-65"></a>            <span class="k">else</span> <span class="kc">None</span>
@@ -7849,21 +7849,21 @@
 </span><span id="__span-0-71"><a id="__codelineno-0-71" name="__codelineno-0-71"></a>            <span class="p">)</span>
 </span><span id="__span-0-72"><a id="__codelineno-0-72" name="__codelineno-0-72"></a>            <span class="k">if</span> <span class="p">(</span>
 </span><span id="__span-0-73"><a id="__codelineno-0-73" name="__codelineno-0-73"></a>                <span class="n">code</span> <span class="o">:=</span> <span class="n">obj</span><span class="o">.</span><span class="n">fhirpath_single</span><span class="p">(</span>
-</span><span id="__span-0-74"><a id="__codelineno-0-74" name="__codelineno-0-74"></a>                    <span class="s2">&quot;Patient.extension(&#39;http://hl7.org/fhir/us/core/StructureDefinition/us-core-birthsex&#39;).valueCode.getValue()&quot;</span>
+</span><span id="__span-0-74"><a id="__codelineno-0-74" name="__codelineno-0-74"></a>                    <span class="s2">"Patient.extension('http://hl7.org/fhir/us/core/StructureDefinition/us-core-birthsex').valueCode.getValue()"</span>
 </span><span id="__span-0-75"><a id="__codelineno-0-75" name="__codelineno-0-75"></a>                <span class="p">)</span>
 </span><span id="__span-0-76"><a id="__codelineno-0-76" name="__codelineno-0-76"></a>            <span class="p">)</span>
 </span><span id="__span-0-77"><a id="__codelineno-0-77" name="__codelineno-0-77"></a>            <span class="k">else</span> <span class="kc">None</span>
 </span><span id="__span-0-78"><a id="__codelineno-0-78" name="__codelineno-0-78"></a>        <span class="p">),</span>
-</span><span id="__span-0-79"><a id="__codelineno-0-79" name="__codelineno-0-79"></a>        <span class="n">dateOfBirth</span><span class="o">=</span><span class="n">obj</span><span class="o">.</span><span class="n">fhirpath_single</span><span class="p">(</span><span class="s2">&quot;Patient.birthDate.getValue()&quot;</span><span class="p">),</span>
+</span><span id="__span-0-79"><a id="__codelineno-0-79" name="__codelineno-0-79"></a>        <span class="n">dateOfBirth</span><span class="o">=</span><span class="n">obj</span><span class="o">.</span><span class="n">fhirpath_single</span><span class="p">(</span><span class="s2">"Patient.birthDate.getValue()"</span><span class="p">),</span>
 </span><span id="__span-0-80"><a id="__codelineno-0-80" name="__codelineno-0-80"></a>        <span class="n">endOfRecords</span><span class="o">=</span><span class="n">obj</span><span class="o">.</span><span class="n">fhirpath_single</span><span class="p">(</span>
-</span><span id="__span-0-81"><a id="__codelineno-0-81" name="__codelineno-0-81"></a>            <span class="s2">&quot;Patient.extension(&#39;http://onconova.github.io/fhir/StructureDefinition/onconova-ext-cancer-patient-end-of-records&#39;).valueDate.getValue()&quot;</span>
+</span><span id="__span-0-81"><a id="__codelineno-0-81" name="__codelineno-0-81"></a>            <span class="s2">"Patient.extension('http://onconova.github.io/fhir/StructureDefinition/onconova-ext-cancer-patient-end-of-records').valueDate.getValue()"</span>
 </span><span id="__span-0-82"><a id="__codelineno-0-82" name="__codelineno-0-82"></a>        <span class="p">),</span>
-</span><span id="__span-0-83"><a id="__codelineno-0-83" name="__codelineno-0-83"></a>        <span class="n">dateOfDeath</span><span class="o">=</span><span class="n">obj</span><span class="o">.</span><span class="n">fhirpath_single</span><span class="p">(</span><span class="s2">&quot;Patient.deceasedDateTime.getValue()&quot;</span><span class="p">),</span>
+</span><span id="__span-0-83"><a id="__codelineno-0-83" name="__codelineno-0-83"></a>        <span class="n">dateOfDeath</span><span class="o">=</span><span class="n">obj</span><span class="o">.</span><span class="n">fhirpath_single</span><span class="p">(</span><span class="s2">"Patient.deceasedDateTime.getValue()"</span><span class="p">),</span>
 </span><span id="__span-0-84"><a id="__codelineno-0-84" name="__codelineno-0-84"></a>        <span class="n">causeOfDeath</span><span class="o">=</span><span class="p">(</span>
 </span><span id="__span-0-85"><a id="__codelineno-0-85" name="__codelineno-0-85"></a>            <span class="n">CodedConcept</span><span class="o">.</span><span class="n">model_validate</span><span class="p">(</span><span class="n">coding</span><span class="o">.</span><span class="n">model_dump</span><span class="p">())</span>
 </span><span id="__span-0-86"><a id="__codelineno-0-86" name="__codelineno-0-86"></a>            <span class="k">if</span> <span class="p">(</span>
 </span><span id="__span-0-87"><a id="__codelineno-0-87" name="__codelineno-0-87"></a>                <span class="n">coding</span> <span class="o">:=</span> <span class="n">obj</span><span class="o">.</span><span class="n">fhirpath_single</span><span class="p">(</span>
-</span><span id="__span-0-88"><a id="__codelineno-0-88" name="__codelineno-0-88"></a>                    <span class="s2">&quot;Patient.deceasedDateTime.extension(&#39;http://onconova.github.io/fhir/StructureDefinition/onconova-ext-cancer-patient-cause-of-death&#39;).valueCodeableConcept.coding&quot;</span>
+</span><span id="__span-0-88"><a id="__codelineno-0-88" name="__codelineno-0-88"></a>                    <span class="s2">"Patient.deceasedDateTime.extension('http://onconova.github.io/fhir/StructureDefinition/onconova-ext-cancer-patient-cause-of-death').valueCodeableConcept.coding"</span>
 </span><span id="__span-0-89"><a id="__codelineno-0-89" name="__codelineno-0-89"></a>                <span class="p">)</span>
 </span><span id="__span-0-90"><a id="__codelineno-0-90" name="__codelineno-0-90"></a>            <span class="p">)</span>
 </span><span id="__span-0-91"><a id="__codelineno-0-91" name="__codelineno-0-91"></a>            <span class="k">else</span> <span class="kc">None</span>
@@ -8024,14 +8024,14 @@
 </span><span id="__span-0-98"><a id="__codelineno-0-98" name="__codelineno-0-98"></a>    <span class="n">resource</span> <span class="o">=</span> <span class="n">fhir</span><span class="o">.</span><span class="n">OnconovaCancerPatient</span><span class="o">.</span><span class="n">model_construct</span><span class="p">()</span>
 </span><span id="__span-0-99"><a id="__codelineno-0-99" name="__codelineno-0-99"></a>    <span class="n">resource</span><span class="o">.</span><span class="n">id</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">obj</span><span class="o">.</span><span class="n">id</span><span class="p">)</span>
 </span><span id="__span-0-100"><a id="__codelineno-0-100" name="__codelineno-0-100"></a>    <span class="n">resource</span><span class="o">.</span><span class="n">text</span> <span class="o">=</span> <span class="n">Narrative</span><span class="p">(</span>
-</span><span id="__span-0-101"><a id="__codelineno-0-101" name="__codelineno-0-101"></a>        <span class="n">status</span><span class="o">=</span><span class="s2">&quot;generated&quot;</span><span class="p">,</span>
-</span><span id="__span-0-102"><a id="__codelineno-0-102" name="__codelineno-0-102"></a>        <span class="n">div</span><span class="o">=</span><span class="sa">f</span><span class="s1">&#39;&lt;div xmlns=&quot;http://www.w3.org/1999/xhtml&quot;&gt;</span><span class="si">{</span><span class="n">obj</span><span class="o">.</span><span class="n">description</span><span class="si">}</span><span class="s1">&lt;/div&gt;&#39;</span><span class="p">,</span>
+</span><span id="__span-0-101"><a id="__codelineno-0-101" name="__codelineno-0-101"></a>        <span class="n">status</span><span class="o">=</span><span class="s2">"generated"</span><span class="p">,</span>
+</span><span id="__span-0-102"><a id="__codelineno-0-102" name="__codelineno-0-102"></a>        <span class="n">div</span><span class="o">=</span><span class="sa">f</span><span class="s1">'&lt;div xmlns="http://www.w3.org/1999/xhtml"&gt;</span><span class="si">{</span><span class="n">obj</span><span class="o">.</span><span class="n">description</span><span class="si">}</span><span class="s1">&lt;/div&gt;'</span><span class="p">,</span>
 </span><span id="__span-0-103"><a id="__codelineno-0-103" name="__codelineno-0-103"></a>    <span class="p">)</span>
 </span><span id="__span-0-104"><a id="__codelineno-0-104" name="__codelineno-0-104"></a>    <span class="n">resource</span><span class="o">.</span><span class="n">identifier</span> <span class="o">=</span> <span class="p">[</span>
 </span><span id="__span-0-105"><a id="__codelineno-0-105" name="__codelineno-0-105"></a>        <span class="n">fhir</span><span class="o">.</span><span class="n">OnconovaCancerPatientOnconovaIdentifier</span><span class="p">(</span><span class="n">value</span><span class="o">=</span><span class="n">obj</span><span class="o">.</span><span class="n">pseudoidentifier</span><span class="p">),</span>
 </span><span id="__span-0-106"><a id="__codelineno-0-106" name="__codelineno-0-106"></a>        <span class="n">fhir</span><span class="o">.</span><span class="n">OnconovaCancerPatientClinicalIdentifier</span><span class="p">(</span>
 </span><span id="__span-0-107"><a id="__codelineno-0-107" name="__codelineno-0-107"></a>            <span class="n">value</span><span class="o">=</span><span class="n">obj</span><span class="o">.</span><span class="n">clinicalIdentifier</span><span class="p">,</span>
-</span><span id="__span-0-108"><a id="__codelineno-0-108" name="__codelineno-0-108"></a>            <span class="n">system</span><span class="o">=</span><span class="n">obj</span><span class="o">.</span><span class="n">clinicalCenter</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">&quot; &quot;</span><span class="p">,</span> <span class="s2">&quot;-&quot;</span><span class="p">),</span>
+</span><span id="__span-0-108"><a id="__codelineno-0-108" name="__codelineno-0-108"></a>            <span class="n">system</span><span class="o">=</span><span class="n">obj</span><span class="o">.</span><span class="n">clinicalCenter</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">" "</span><span class="p">,</span> <span class="s2">"-"</span><span class="p">),</span>
 </span><span id="__span-0-109"><a id="__codelineno-0-109" name="__codelineno-0-109"></a>        <span class="p">),</span>
 </span><span id="__span-0-110"><a id="__codelineno-0-110" name="__codelineno-0-110"></a>    <span class="p">]</span>
 </span><span id="__span-0-111"><a id="__codelineno-0-111" name="__codelineno-0-111"></a>    <span class="n">resource</span><span class="o">.</span><span class="n">gender</span> <span class="o">=</span> <span class="n">obj</span><span class="o">.</span><span class="n">gender</span><span class="o">.</span><span class="n">code</span>
@@ -8063,7 +8063,7 @@
 </span><span id="__span-0-137"><a id="__codelineno-0-137" name="__codelineno-0-137"></a>            <span class="k">for</span> <span class="n">ext</span> <span class="ow">in</span> <span class="p">[</span>
 </span><span id="__span-0-138"><a id="__codelineno-0-138" name="__codelineno-0-138"></a>                <span class="n">fhir</span><span class="o">.</span><span class="n">OnconovaCancerPatientVitalStatus</span><span class="p">(</span>
 </span><span id="__span-0-139"><a id="__codelineno-0-139" name="__codelineno-0-139"></a>                    <span class="n">valueCodeableConcept</span><span class="o">=</span><span class="n">fhir</span><span class="o">.</span><span class="n">CodeableConcept</span><span class="p">(</span>
-</span><span id="__span-0-140"><a id="__codelineno-0-140" name="__codelineno-0-140"></a>                        <span class="n">coding</span><span class="o">=</span><span class="p">[</span><span class="bp">cls</span><span class="o">.</span><span class="n">map_to_fhir</span><span class="p">(</span><span class="s2">&quot;vitalStatus&quot;</span><span class="p">,</span> <span class="n">obj</span><span class="o">.</span><span class="n">vitalStatus</span><span class="p">)]</span>
+</span><span id="__span-0-140"><a id="__codelineno-0-140" name="__codelineno-0-140"></a>                        <span class="n">coding</span><span class="o">=</span><span class="p">[</span><span class="bp">cls</span><span class="o">.</span><span class="n">map_to_fhir</span><span class="p">(</span><span class="s2">"vitalStatus"</span><span class="p">,</span> <span class="n">obj</span><span class="o">.</span><span class="n">vitalStatus</span><span class="p">)]</span>
 </span><span id="__span-0-141"><a id="__codelineno-0-141" name="__codelineno-0-141"></a>                    <span class="p">)</span>
 </span><span id="__span-0-142"><a id="__codelineno-0-142" name="__codelineno-0-142"></a>                <span class="p">),</span>
 </span><span id="__span-0-143"><a id="__codelineno-0-143" name="__codelineno-0-143"></a>                <span class="p">(</span>
@@ -8109,7 +8109,7 @@
 </span><span id="__span-0-183"><a id="__codelineno-0-183" name="__codelineno-0-183"></a>        <span class="n">resource</span><span class="o">.</span><span class="n">extension</span><span class="o">.</span><span class="n">extend</span><span class="p">(</span>
 </span><span id="__span-0-184"><a id="__codelineno-0-184" name="__codelineno-0-184"></a>            <span class="p">[</span>
 </span><span id="__span-0-185"><a id="__codelineno-0-185" name="__codelineno-0-185"></a>                <span class="n">fhir</span><span class="o">.</span><span class="n">CancerPatientDataContributors</span><span class="p">(</span>
-</span><span id="__span-0-186"><a id="__codelineno-0-186" name="__codelineno-0-186"></a>                    <span class="n">valueReference</span><span class="o">=</span><span class="n">Reference</span><span class="p">(</span><span class="nb">type</span><span class="o">=</span><span class="s2">&quot;Person&quot;</span><span class="p">,</span> <span class="n">display</span><span class="o">=</span><span class="n">contributor</span><span class="p">)</span>
+</span><span id="__span-0-186"><a id="__codelineno-0-186" name="__codelineno-0-186"></a>                    <span class="n">valueReference</span><span class="o">=</span><span class="n">Reference</span><span class="p">(</span><span class="nb">type</span><span class="o">=</span><span class="s2">"Person"</span><span class="p">,</span> <span class="n">display</span><span class="o">=</span><span class="n">contributor</span><span class="p">)</span>
 </span><span id="__span-0-187"><a id="__codelineno-0-187" name="__codelineno-0-187"></a>                <span class="p">)</span>
 </span><span id="__span-0-188"><a id="__codelineno-0-188" name="__codelineno-0-188"></a>                <span class="k">for</span> <span class="n">contributor</span> <span class="ow">in</span> <span class="n">obj</span><span class="o">.</span><span class="n">contributors</span>
 </span><span id="__span-0-189"><a id="__codelineno-0-189" name="__codelineno-0-189"></a>            <span class="p">]</span>
@@ -8117,7 +8117,7 @@
 </span><span id="__span-0-191"><a id="__codelineno-0-191" name="__codelineno-0-191"></a>    <span class="k">if</span> <span class="n">obj</span><span class="o">.</span><span class="n">consentStatus</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
 </span><span id="__span-0-192"><a id="__codelineno-0-192" name="__codelineno-0-192"></a>        <span class="n">resource</span><span class="o">.</span><span class="n">extension</span><span class="o">.</span><span class="n">append</span><span class="p">(</span>
 </span><span id="__span-0-193"><a id="__codelineno-0-193" name="__codelineno-0-193"></a>            <span class="n">fhir</span><span class="o">.</span><span class="n">CancerPatientConsentStatus</span><span class="p">(</span>
-</span><span id="__span-0-194"><a id="__codelineno-0-194" name="__codelineno-0-194"></a>                <span class="n">valueCode</span><span class="o">=</span><span class="bp">cls</span><span class="o">.</span><span class="n">map_to_fhir</span><span class="p">(</span><span class="s2">&quot;consentStatus&quot;</span><span class="p">,</span> <span class="n">obj</span><span class="o">.</span><span class="n">consentStatus</span><span class="p">)</span>
+</span><span id="__span-0-194"><a id="__codelineno-0-194" name="__codelineno-0-194"></a>                <span class="n">valueCode</span><span class="o">=</span><span class="bp">cls</span><span class="o">.</span><span class="n">map_to_fhir</span><span class="p">(</span><span class="s2">"consentStatus"</span><span class="p">,</span> <span class="n">obj</span><span class="o">.</span><span class="n">consentStatus</span><span class="p">)</span>
 </span><span id="__span-0-195"><a id="__codelineno-0-195" name="__codelineno-0-195"></a>            <span class="p">)</span>
 </span><span id="__span-0-196"><a id="__codelineno-0-196" name="__codelineno-0-196"></a>        <span class="p">)</span>
 </span><span id="__span-0-197"><a id="__codelineno-0-197" name="__codelineno-0-197"></a>
@@ -8126,9 +8126,9 @@
 </span><span id="__span-0-200"><a id="__codelineno-0-200" name="__codelineno-0-200"></a>            <span class="n">fhir</span><span class="o">.</span><span class="n">CancerPatientOverallSurvival</span><span class="p">(</span>
 </span><span id="__span-0-201"><a id="__codelineno-0-201" name="__codelineno-0-201"></a>                <span class="n">valueDuration</span><span class="o">=</span><span class="n">Duration</span><span class="p">(</span>
 </span><span id="__span-0-202"><a id="__codelineno-0-202" name="__codelineno-0-202"></a>                    <span class="n">value</span><span class="o">=</span><span class="n">obj</span><span class="o">.</span><span class="n">overallSurvival</span><span class="p">,</span>
-</span><span id="__span-0-203"><a id="__codelineno-0-203" name="__codelineno-0-203"></a>                    <span class="n">unit</span><span class="o">=</span><span class="s2">&quot;months&quot;</span><span class="p">,</span>
-</span><span id="__span-0-204"><a id="__codelineno-0-204" name="__codelineno-0-204"></a>                    <span class="n">system</span><span class="o">=</span><span class="s2">&quot;http://unitsofmeasure.org&quot;</span><span class="p">,</span>
-</span><span id="__span-0-205"><a id="__codelineno-0-205" name="__codelineno-0-205"></a>                    <span class="n">code</span><span class="o">=</span><span class="s2">&quot;m&quot;</span><span class="p">,</span>
+</span><span id="__span-0-203"><a id="__codelineno-0-203" name="__codelineno-0-203"></a>                    <span class="n">unit</span><span class="o">=</span><span class="s2">"months"</span><span class="p">,</span>
+</span><span id="__span-0-204"><a id="__codelineno-0-204" name="__codelineno-0-204"></a>                    <span class="n">system</span><span class="o">=</span><span class="s2">"http://unitsofmeasure.org"</span><span class="p">,</span>
+</span><span id="__span-0-205"><a id="__codelineno-0-205" name="__codelineno-0-205"></a>                    <span class="n">code</span><span class="o">=</span><span class="s2">"m"</span><span class="p">,</span>
 </span><span id="__span-0-206"><a id="__codelineno-0-206" name="__codelineno-0-206"></a>                <span class="p">)</span>
 </span><span id="__span-0-207"><a id="__codelineno-0-207" name="__codelineno-0-207"></a>            <span class="p">)</span>
 </span><span id="__span-0-208"><a id="__codelineno-0-208" name="__codelineno-0-208"></a>        <span class="p">)</span>
@@ -8166,7 +8166,7 @@
 
     </div>
 
-</div><div class='document-dates-plugin-wrapper document-dates-bottom'><div class='document-dates-plugin'><span data-tippy-content='Created: 2026-04-26'><span class='material-icons' data-icon='doc_created'></span><time datetime='2026-04-26T16:12:36.913745' locale='en'>2026-04-26</time></span><span data-tippy-content='Last Update: 2026-04-26'><span class='material-icons' data-icon='doc_modified'></span><time datetime='2026-04-26T16:12:36.913745' locale='en'>2026-04-26</time></span><span data-tippy-content='Author: runner'><span class='material-icons' data-icon='doc_author'></span>runner</span></div></div>
+</div><div class='document-dates-plugin-wrapper document-dates-bottom'><div class='document-dates-plugin'><span data-tippy-content='Created: 2026-12-02'><span class='material-icons' data-icon='doc_created'></span><time datetime='2026-12-02T16:56:28.630961' locale='en'>2026-12-02</time></span><span data-tippy-content='Last Update: 2026-12-02'><span class='material-icons' data-icon='doc_modified'></span><time datetime='2026-12-02T16:56:28.630961' locale='en'>2026-12-02</time></span><span data-tippy-content='Author: runner'><span class='material-icons' data-icon='doc_author'></span>runner</span></div></div>
 
 
 

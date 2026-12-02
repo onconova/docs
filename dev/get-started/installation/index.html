@@ -66,15 +66,15 @@
     
       <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
     
-      <link rel="stylesheet" href="../../assets/document_dates/tippy/material.css">
-    
-      <link rel="stylesheet" href="../../assets/document_dates/tippy/shift-away.css">
-    
       <link rel="stylesheet" href="../../assets/document_dates/tippy/tippy.css">
     
       <link rel="stylesheet" href="../../assets/document_dates/tippy/scale.css">
     
+      <link rel="stylesheet" href="../../assets/document_dates/tippy/shift-away.css">
+    
       <link rel="stylesheet" href="../../assets/document_dates/tippy/light.css">
+    
+      <link rel="stylesheet" href="../../assets/document_dates/tippy/material.css">
     
       <link rel="stylesheet" href="../../assets/document_dates/tippy/backdrop.css">
     
@@ -7571,7 +7571,7 @@ If a command requires an active internet connection, you can switch to a tab whe
 <div class="tabbed-set tabbed-alternate" data-tabs="3:2"><input checked="checked" id="__tabbed_3_1" name="__tabbed_3" type="radio" /><input id="__tabbed_3_2" name="__tabbed_3" type="radio" /><div class="tabbed-labels"><label for="__tabbed_3_1">OpenSSL</label><label for="__tabbed_3_2">Certbot</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
-<div class="language-shell highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>openssl<span class="w"> </span>req<span class="w"> </span>-x509<span class="w"> </span>-newkey<span class="w"> </span>rsa:4096<span class="w"> </span>-keyout<span class="w"> </span>localhost-key.pem<span class="w"> </span>-out<span class="w"> </span>localhost.pem<span class="w"> </span>-sha256<span class="w"> </span>-days<span class="w"> </span><span class="m">3650</span><span class="w"> </span>-nodes<span class="w"> </span>-subj<span class="w"> </span><span class="s2">&quot;/C=XX/ST=Local/L=Local/O=localhost/OU=localhost/CN=localhost&quot;</span>
+<div class="language-shell highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>openssl<span class="w"> </span>req<span class="w"> </span>-x509<span class="w"> </span>-newkey<span class="w"> </span>rsa:4096<span class="w"> </span>-keyout<span class="w"> </span>localhost-key.pem<span class="w"> </span>-out<span class="w"> </span>localhost.pem<span class="w"> </span>-sha256<span class="w"> </span>-days<span class="w"> </span><span class="m">3650</span><span class="w"> </span>-nodes<span class="w"> </span>-subj<span class="w"> </span><span class="s2">"/C=XX/ST=Local/L=Local/O=localhost/OU=localhost/CN=localhost"</span>
 </span></code></pre></div>
 </div>
 <div class="tabbed-block">
@@ -7618,8 +7618,8 @@ If a command requires an active internet connection, you can switch to a tab whe
 <ul>
 <li>
 <p>Set the absolute paths to the SSL certificates you obtained or generated in the previous step:
-    <div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="nv">ONCONOVA_REVERSE_PROXY_SSL_CERTIFICATE_BUNDLE</span><span class="o">=</span><span class="s1">&#39;/path/to/certificate.pem&#39;</span>
-</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="nv">ONCONOVA_REVERSE_PROXY_SSL_CERTIFICATE_PRIVATE_KEY</span><span class="o">=</span><span class="s1">&#39;/path/to/privkey.pem&#39;</span>
+    <div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="nv">ONCONOVA_REVERSE_PROXY_SSL_CERTIFICATE_BUNDLE</span><span class="o">=</span><span class="s1">'/path/to/certificate.pem'</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="nv">ONCONOVA_REVERSE_PROXY_SSL_CERTIFICATE_PRIVATE_KEY</span><span class="o">=</span><span class="s1">'/path/to/privkey.pem'</span>
 </span></code></pre></div></p>
 </li>
 <li>
@@ -7671,9 +7671,9 @@ If a command requires an active internet connection, you can switch to a tab whe
 <li>
 <p>Build the Onconova images:</p>
 <p><div class="language-bash highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>docker<span class="w"> </span>compose<span class="w"> </span>build<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="w">    </span>--build-arg<span class="w"> </span><span class="nv">http_proxy</span><span class="o">=</span><span class="s1">&#39;http://&lt;username&gt;:&lt;password&gt;@&lt;hostname&gt;:&lt;port&gt;&#39;</span><span class="w"> </span><span class="se">\</span>
-</span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="w">    </span>--build-arg<span class="w"> </span><span class="nv">https_proxy</span><span class="o">=</span><span class="s1">&#39;http://&lt;username&gt;:&lt;password&gt;@&lt;hostname&gt;:&lt;port&gt;&#39;</span><span class="w"> </span><span class="se">\</span>
-</span><span id="__span-11-4"><a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a><span class="w">    </span>--build-arg<span class="w"> </span><span class="nv">ROOT_CA_CERTIFICATES</span><span class="o">=</span><span class="s1">&#39;root-ca-certificates.pem&#39;</span>
+</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="w">    </span>--build-arg<span class="w"> </span><span class="nv">http_proxy</span><span class="o">=</span><span class="s1">'http://&lt;username&gt;:&lt;password&gt;@&lt;hostname&gt;:&lt;port&gt;'</span><span class="w"> </span><span class="se">\</span>
+</span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="w">    </span>--build-arg<span class="w"> </span><span class="nv">https_proxy</span><span class="o">=</span><span class="s1">'http://&lt;username&gt;:&lt;password&gt;@&lt;hostname&gt;:&lt;port&gt;'</span><span class="w"> </span><span class="se">\</span>
+</span><span id="__span-11-4"><a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a><span class="w">    </span>--build-arg<span class="w"> </span><span class="nv">ROOT_CA_CERTIFICATES</span><span class="o">=</span><span class="s1">'root-ca-certificates.pem'</span>
 </span></code></pre></div>
 Replace proxy credentials based on your environment.</p>
 </li>
@@ -7693,10 +7693,10 @@ Replace proxy credentials based on your environment.</p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>&gt;&gt;&gt;<span class="w"> </span>docker<span class="w"> </span>compose<span class="w"> </span>ps
 </span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a>
 </span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a>CONTAINER<span class="w"> </span>ID<span class="w">   </span>IMAGE<span class="w">                </span>COMMAND<span class="w">                  </span>NAMES
-</span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a>************<span class="w">   </span>nginx:1.23<span class="w">           </span><span class="s2">&quot;/docker-entrypoint.…&quot;</span><span class="w">   </span>onconova-reverse-proxy
-</span><span id="__span-13-5"><a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a>************<span class="w">   </span>client<span class="w">               </span><span class="s2">&quot;docker-entrypoint.s…&quot;</span><span class="w">   </span>onconova-client
-</span><span id="__span-13-6"><a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a>************<span class="w">   </span>server<span class="w">               </span><span class="s2">&quot;python manage.py ru…&quot;</span><span class="w">   </span>onconova-server
-</span><span id="__span-13-7"><a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a>************<span class="w">   </span>postgres:13-alpine<span class="w">   </span><span class="s2">&quot;docker-entrypoint.s…&quot;</span><span class="w">   </span>onconova-database
+</span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a>************<span class="w">   </span>nginx:1.23<span class="w">           </span><span class="s2">"/docker-entrypoint.…"</span><span class="w">   </span>onconova-reverse-proxy
+</span><span id="__span-13-5"><a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a>************<span class="w">   </span>client<span class="w">               </span><span class="s2">"docker-entrypoint.s…"</span><span class="w">   </span>onconova-client
+</span><span id="__span-13-6"><a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a>************<span class="w">   </span>server<span class="w">               </span><span class="s2">"python manage.py ru…"</span><span class="w">   </span>onconova-server
+</span><span id="__span-13-7"><a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a>************<span class="w">   </span>postgres:13-alpine<span class="w">   </span><span class="s2">"docker-entrypoint.s…"</span><span class="w">   </span>onconova-database
 </span></code></pre></div></p>
 </li>
 <li>
@@ -7705,15 +7705,15 @@ Replace proxy credentials based on your environment.</p>
 <div class="tabbed-set tabbed-alternate" data-tabs="8:2"><input checked="checked" id="__tabbed_8_1" name="__tabbed_8" type="radio" /><input id="__tabbed_8_2" name="__tabbed_8" type="radio" /><div class="tabbed-labels"><label for="__tabbed_8_1">Server</label><label for="__tabbed_8_2">Client</label></div>
 <div class="tabbed-content">
 <div class="tabbed-block">
-<div class="language-sh highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>bash<span class="w"> </span>-c<span class="w"> </span><span class="s1">&#39;export $(grep -v &quot;^#&quot; .env | xargs); \</span>
+<div class="language-sh highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>bash<span class="w"> </span>-c<span class="w"> </span><span class="s1">'export $(grep -v "^#" .env | xargs); \</span>
 </span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a><span class="s1">curl https://${ONCONOVA_REVERSE_PROXY_HOST}:${ONCONOVA_REVERSE_PROXY_HTTPS_PORT}/api/v1/healthcheck \</span>
-</span><span id="__span-14-3"><a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a><span class="s1">--cacert ./certificates/cert.pem -f -o /dev/null;&#39;</span>
+</span><span id="__span-14-3"><a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a><span class="s1">--cacert ./certificates/cert.pem -f -o /dev/null;'</span>
 </span></code></pre></div>
 </div>
 <div class="tabbed-block">
-<div class="language-sh highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>bash<span class="w"> </span>-c<span class="w"> </span><span class="s1">&#39;export $(grep -v &quot;^#&quot; .env | xargs); \</span>
+<div class="language-sh highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>bash<span class="w"> </span>-c<span class="w"> </span><span class="s1">'export $(grep -v "^#" .env | xargs); \</span>
 </span><span id="__span-15-2"><a id="__codelineno-15-2" name="__codelineno-15-2" href="#__codelineno-15-2"></a><span class="s1">curl https://${ONCONOVA_REVERSE_PROXY_HOST}:${ONCONOVA_REVERSE_PROXY_HTTPS_PORT}/login \</span>
-</span><span id="__span-15-3"><a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a><span class="s1">--cacert ./certificates/cert.pem -f -o /dev/null;&#39;</span>
+</span><span id="__span-15-3"><a id="__codelineno-15-3" name="__codelineno-15-3" href="#__codelineno-15-3"></a><span class="s1">--cacert ./certificates/cert.pem -f -o /dev/null;'</span>
 </span></code></pre></div>
 </div>
 </div>
@@ -7759,7 +7759,7 @@ Replace proxy credentials based on your environment.</p>
 <p>Run the following command to populate all terminology tables in the database. </p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>docker<span class="w"> </span>compose<span class="w"> </span>run<span class="w"> </span><span class="se">\</span>
 </span><span id="__span-18-2"><a id="__codelineno-18-2" name="__codelineno-18-2" href="#__codelineno-18-2"></a><span class="w">    </span>-v<span class="w"> </span>/absolute/path/to/SnomedCT_International*.zip:/app/data/snomed.zip<span class="w"> </span><span class="se">\</span>
-</span><span id="__span-18-3"><a id="__codelineno-18-3" name="__codelineno-18-3" href="#__codelineno-18-3"></a><span class="w">    </span>-e<span class="w"> </span><span class="nv">ONCONOVA_SNOMED_ZIPFILE_PATH</span><span class="o">=</span><span class="s1">&#39;/app/data/snomed.zip&#39;</span><span class="w"> </span><span class="se">\</span>
+</span><span id="__span-18-3"><a id="__codelineno-18-3" name="__codelineno-18-3" href="#__codelineno-18-3"></a><span class="w">    </span>-e<span class="w"> </span><span class="nv">ONCONOVA_SNOMED_ZIPFILE_PATH</span><span class="o">=</span><span class="s1">'/app/data/snomed.zip'</span><span class="w"> </span><span class="se">\</span>
 </span><span id="__span-18-4"><a id="__codelineno-18-4" name="__codelineno-18-4" href="#__codelineno-18-4"></a><span class="w">    </span>server<span class="w"> </span>python<span class="w"> </span>manage.py<span class="w"> </span>termsynch
 </span></code></pre></div>
 <p><strong>Notes:</strong></p>
@@ -7803,7 +7803,7 @@ Review logs carefully and resolve issues before using the application.</p>
 Store this backup in a secure location to quickly restore a clean state if needed.</p>
 </li>
 </ul>
-<div class='document-dates-plugin-wrapper document-dates-bottom'><div class='document-dates-plugin'><span data-tippy-content='Created: 2025-06-17'><span class='material-icons' data-icon='doc_created'></span><time datetime='2025-06-17T20:14:42' locale='en'>2025-06-17</time></span><span data-tippy-content='Last Update: 2026-04-26'><span class='material-icons' data-icon='doc_modified'></span><time datetime='2026-04-26T16:11:17.060889' locale='en'>2026-04-26</time></span><span data-tippy-content='Author: runner'><span class='material-icons' data-icon='doc_author'></span>runner</span></div></div>
+<div class='document-dates-plugin-wrapper document-dates-bottom'><div class='document-dates-plugin'><span data-tippy-content='Created: 2025-06-17'><span class='material-icons' data-icon='doc_created'></span><time datetime='2025-06-17T20:14:42' locale='en'>2025-06-17</time></span><span data-tippy-content='Last Update: 2026-12-02'><span class='material-icons' data-icon='doc_modified'></span><time datetime='2026-12-02T16:55:12.509958' locale='en'>2026-12-02</time></span><span data-tippy-content='Author: runner'><span class='material-icons' data-icon='doc_author'></span>runner</span></div></div>
 
 
 
